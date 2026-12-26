@@ -13,9 +13,34 @@ Reporting & Analytics: Generating sales reports and analyzing business performan
 
 Project Objective: To simplify restaurant management, improve communication and coordination between staff members, and provide an intuitive, user-friendly experience for restaurant owners, employees, and customers.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Screenshots
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![Screenshot 1](Screenshot_20240616-190523.jpg)
+
+![Screenshot 2](Screenshot_20240617-071941.jpg)
+
+![Screenshot 3](Screenshot_20240617-073137.jpg)
+
+![Screenshot 4](Screenshot_20240617-073147.jpg)
+
+![Screenshot 5](Screenshot_20240617-083604.jpg)
+
+![Screenshot 6](Screenshot_20240617-083612.jpg)
+
+![Screenshot 7](Screenshot_20240617-083614.jpg)
+
+![Screenshot 8](Screenshot_20240617-083627.jpg)
+
+![Screenshot 9](Screenshot_20240617-083631.jpg)
+
+![Screenshot 10](Screenshot_20240617-094340.jpg)
+
+![Screenshot 11](Screenshot_20240617-095308.jpg)
+
+![Screenshot 12](Screenshot_20240617-104950.jpg)
+
+![Screenshot 13](Screenshot_20240617-114858.jpg)
+
+![Screenshot 14](Screenshot_20240617-115213.jpg)
+
+![Screenshot 15](Screenshot_20240617-115224.jpg)
