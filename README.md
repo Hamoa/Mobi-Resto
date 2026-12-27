@@ -13,6 +13,8 @@ Reporting & Analytics: Generating sales reports and analyzing business performan
 
 Project Objective: To simplify restaurant management, improve communication and coordination between staff members, and provide an intuitive, user-friendly experience for restaurant owners, employees, and customers.
 
+Tools: Flutter, Supabase.
+
 ## Screenshots
 
 ![Screenshot 1](Screenshot_20240616-190523.jpg)
